@@ -1,0 +1,288 @@
+12-28 21:47:56.797   562   640 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:47:56.983   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:47:56.989  1454  1828 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:47:57.016   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-28 21:47:57.016   562   852 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package com.gabrielrbro.brisa isStopped false
+12-28 21:47:57.017   562  1474 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:47:57.043   562  1375 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:47:57.053  1454  1828 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:47:57.322   562  1476 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:47:57.345   562  1375 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:47:57.349   562  1375 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-28 21:47:57.559  1670  1944 I A       : GoogleAppWidgets onStartupAfterPackageReplaced
+12-28 21:47:57.739  2447  2485 W Brisa   : Falha ao procurar atualização
+12-28 21:47:57.786   562  1661 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:47:58.040   562  1476 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:47:58.841   562  1476 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:47:58.841   562  1375 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:47:58.841   562  1375 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:47:59.855   562  1661 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-28 21:48:00.423   562  1375 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:00.529   562  1667 I AppWidgetServiceImpl: getAppWidgetIdsForHost() 0
+12-28 21:48:01.525   562  1472 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:01.625   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:01.625   562   852 I AppWidgetServiceImpl: deleteWidgetsLocked() provider=Provider{ProviderId{user:0, app:10144, cmp:ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.opa.widget.impl.OpaWidgetProvider}}} userId=-1
+12-28 21:48:01.625   562   852 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10144, cmp:ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.opa.widget.impl.OpaWidgetProvider}}}
+12-28 21:48:01.625   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:01.661   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:01.854   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:01.854   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:01.856   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:01.856   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:01.930   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:01.930   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:01.930   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:01.930   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:01.930   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:01.930   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:02.711   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-28 21:48:02.711   562   852 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10096 package com.google.android.documentsui isStopped false
+12-28 21:48:02.723   562   583 I AppWidgetServiceImpl: Processing of handleUserUnlocked u0 took 0 ms
+12-28 21:48:02.846   562   594 D SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.appwidget.AppWidgetService
+12-28 21:48:02.846   562   594 V SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.appwidget.AppWidgetService took to complete: 0ms
+12-28 21:48:03.709   562  1666 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:04.024   562  1374 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:04.387   562   962 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:04.999  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:04.999   562  1665 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:05.001   562  1476 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:05.435  2971  2971 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:48:05.453  2971  2971 I AndroidRuntime: Using default boot image
+12-28 21:48:05.454  2971  2971 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:48:05.766  2971  2971 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 21:48:06.356   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:07.052  2971  2971 D AndroidRuntime: Shutting down VM
+12-28 21:48:07.091   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:07.208   562  1472 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:07.297   562  1217 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:07.332   562  1775 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:07.333   562  1775 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-28 21:48:07.463   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:07.817   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:07.819   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:07.847   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:07.847   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:08.054   562  1472 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:08.182   562  1666 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:08.275   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:08.372   562  1777 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:08.515   562   962 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:09.432   562  1169 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:09.474   562  1776 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:09.488   562  1169 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-28 21:48:11.052   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:11.052   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:11.065   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:11.134   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:11.135   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:11.145   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:11.180   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:11.219   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:11.229   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:11.229   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:11.786   562   642 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:11.825   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-28 21:48:11.846   562   852 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10134 package com.google.android.apps.messaging isStopped false
+12-28 21:48:11.861  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:11.861   562  1777 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:11.862   562  1777 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:11.897   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-28 21:48:11.897   562   852 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10130 package com.google.android.apps.safetyhub isStopped false
+12-28 21:48:12.874   562  1476 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:12.888  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:12.903   562  1665 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:12.904   562  1476 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:13.179   562  1665 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:13.181  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:13.181   562  1476 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:13.188   562  1476 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:13.690   562  1476 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:13.749  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:13.749   562   642 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:13.749   562  1476 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:14.446   562  1776 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:14.570  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:14.572   562  1668 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:14.573   562  1642 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:15.057   562  1661 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:15.211  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:15.212   562  1661 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:15.213   562  1661 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:15.443   562  1474 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:15.456   562  1217 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:15.456   562  1474 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:15.456   562  1474 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-28 21:48:15.457   562  1474 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:15.467  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:15.467   562  1217 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:15.491   562  1642 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:15.610   562  1474 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:15.729  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:15.730   562  1641 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:15.730   562  1641 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:15.896  3684  3684 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:48:15.920  3684  3684 I AndroidRuntime: Using default boot image
+12-28 21:48:15.920  3684  3684 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:48:15.976   562  1642 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:15.978   562  1642 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:15.980   562   579 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:16.275  3684  3684 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 21:48:17.345  3684  3684 D AndroidRuntime: Shutting down VM
+12-28 21:48:18.516   562   642 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:20.456   562  1776 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:48:20.540   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:20.541   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:20.586   562  1777 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:20.612  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:20.612   562  1474 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:20.615   562  1776 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:21.354   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:21.354   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:21.356   562  1777 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:21.360   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:21.395   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:21.396   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:21.441  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:21.441   562  1666 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:21.448   562  1476 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:21.549   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:21.559   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:21.564   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:21.682   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:21.683   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:21.686   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:21.699   562   579 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:21.702  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:21.705   562  1474 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:21.709   562  1776 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:21.729   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:21.757   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:21.757   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:48:23.049   562   642 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:23.068  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:23.069   562   812 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:23.070   562  1169 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:23.442   562   642 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:23.520  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:48:23.523   562  1472 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:23.525   562   812 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:48:26.021  3985  3985 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:48:26.027  3985  3985 I AndroidRuntime: Using default boot image
+12-28 21:48:26.028  3985  3985 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:48:26.166  3985  3985 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 21:48:27.248  3985  3985 D AndroidRuntime: Shutting down VM
+12-28 21:48:28.856   562  1474 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-28 21:48:29.166   562   579 I AppWidgetServiceImpl: startListening() 0
+12-28 21:48:29.187   562   579 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:29.188   562   579 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-28 21:48:29.237   562  1642 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-28 21:48:31.863  4156  4156 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:48:31.870  4156  4156 I AndroidRuntime: Using default boot image
+12-28 21:48:31.870  4156  4156 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:48:32.014  4156  4156 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 21:48:33.042  4156  4156 D AndroidRuntime: Shutting down VM
+12-28 21:48:36.604   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:36.612   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:36.616   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:36.622   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:37.078  4241  4241 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:48:37.081  4241  4241 I AndroidRuntime: Using default boot image
+12-28 21:48:37.082  4241  4241 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:48:37.207  4241  4241 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 21:48:38.229  4241  4241 D AndroidRuntime: Shutting down VM
+12-28 21:48:40.431  4269  4269 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:48:40.437  4269  4269 I AndroidRuntime: Using default boot image
+12-28 21:48:40.437  4269  4269 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:48:40.563  4269  4269 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 21:48:41.587  4269  4269 D AndroidRuntime: Shutting down VM
+12-28 21:48:42.445   562   993 I AppWidgetServiceImpl: requestPinAppWidget() 0
+12-28 21:48:42.447   562   580 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:42.448   562   580 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-28 21:48:42.692   562   993 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:48:42.692   562   993 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-28 21:48:42.693  1162  1162 D b/267448330: provider: ComponentInfo{com.gabrielrbro.brisa/com.gabrielrbro.brisa.widget.BrisaWidget}, paddedSizes: [360.38095x224.0, 360.38095x224.0, 624.7619x135.61905, 624.7619x135.61905], getMinMaxSizes: Rect(360, 135 - 624, 224)
+12-28 21:48:42.727   562  1169 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-28 21:48:42.727   562  1169 I AppWidgetServiceImpl: cannot find widget for appWidgetId=-1 uid=10179 packageName=com.google.android.apps.nexuslauncher
+12-28 21:48:46.776   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-28 21:48:46.963  4314  4314 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:48:46.966  4314  4314 I AndroidRuntime: Using default boot image
+12-28 21:48:46.966  4314  4314 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:48:47.024  4314  4314 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 21:48:48.038  4314  4314 D AndroidRuntime: Shutting down VM
+12-28 21:48:48.882   562  1475 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-28 21:48:48.884   562  1475 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{2:Host{HostId{user:0, app:10179, hostId:1024, pkg:com.google.android.apps.nexuslauncher}}:null}
+12-28 21:48:48.884   562  1475 I AppWidgetServiceImpl: Allocated widget id 2 for host HostId{user:0, app:10179, hostId:1024, pkg:com.google.android.apps.nexuslauncher}
+12-28 21:48:48.887   562  1475 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-28 21:48:48.888   562  1475 I AppWidgetServiceImpl: Bound widget 2 to provider ProviderId{user:0, app:10209, cmp:ComponentInfo{com.gabrielrbro.brisa/com.gabrielrbro.brisa.widget.BrisaWidget}}
+12-28 21:48:48.901  1162  1227 D ItemInstallQueue: Adding PendingInstallShortcutInfo to queue. Attached info: ItemInfo(id=-1 type=WIDGET container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@7bc6f targetComponent=ComponentInfo{com.gabrielrbro.brisa/com.gabrielrbro.brisa.widget.BrisaWidget} screen=-1 cell(-1,-1) span(4,2) minSpan(2,1) rank=0 user=UserHandle{0} title=null providerName=ComponentInfo{com.gabrielrbro.brisa/com.gabrielrbro.brisa.widget.BrisaWidget} appWidgetId=2)
+12-28 21:48:48.918   562  1475 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-28 21:48:48.919   562   852 D AppWidgetServiceImpl: Trying to notify widget update for package com.gabrielrbro.brisa with widget id: 2
+12-28 21:48:52.108   562   812 I AppWidgetServiceImpl: startListening() 0
+12-28 21:48:53.111  1162  1227 D AddWorkspaceItemsTask: Adding item info to workspace: ItemInfo(id=7 type=WIDGET container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@21a259b targetComponent=ComponentInfo{com.gabrielrbro.brisa/com.gabrielrbro.brisa.widget.BrisaWidget} screen=1 cell(0,0) span(4,2) minSpan(2,1) rank=0 user=UserHandle{0} title=null providerName=ComponentInfo{com.gabrielrbro.brisa/com.gabrielrbro.brisa.widget.BrisaWidget} appWidgetId=2)
+12-28 21:48:53.244   562  1169 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-28 21:48:53.245  1162  1162 I LauncherAppWidgetHostView: App widget created with id: 2
+12-28 21:48:53.245   562  1169 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-28 21:48:53.251  1162  1162 I LauncherAppWidgetHostView: App widget with id: 2 loaded
+12-28 21:48:56.626   562   993 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-28 21:48:59.816   562   993 I AppWidgetServiceImpl: startListening() 0
+12-28 21:49:06.448   562   812 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-28 21:49:10.641  4519  4519 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:49:10.643  4519  4519 I AndroidRuntime: Using default boot image
+12-28 21:49:10.643  4519  4519 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:49:10.721  4519  4519 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 21:49:11.765  4519  4519 D AndroidRuntime: Shutting down VM
+12-28 21:49:12.623   562  1375 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:49:12.630   562  1643 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-28 21:49:12.631   562   852 D AppWidgetServiceImpl: Trying to notify widget update for package com.gabrielrbro.brisa with widget id: 2
+12-28 21:49:23.739   562  1475 I AppWidgetServiceImpl: startListening() 0
+12-28 21:49:26.518   562  1375 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:49:26.528   562  1375 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-28 21:49:26.528   562   852 D AppWidgetServiceImpl: Trying to notify widget update for package com.gabrielrbro.brisa with widget id: 2
+12-28 21:49:28.582   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_RESTARTED on user 0
+12-28 21:49:28.582   562   852 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package com.gabrielrbro.brisa isStopped true
+12-28 21:49:28.583   562   852 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10209, cmp:ComponentInfo{com.gabrielrbro.brisa/com.gabrielrbro.brisa.widget.BrisaWidget}}}
+12-28 21:49:28.583   562   852 D AppWidgetServiceImpl: Trying to notify widget update for package android with widget id: 2
+12-28 21:49:28.674   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-28 21:49:28.674   562   852 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package com.gabrielrbro.brisa isStopped false
+12-28 21:49:28.675   562   852 W BroadcastLoopers: Found previously unknown looper Thread[AppWidgetServiceImpl,5,main]
+12-28 21:49:28.677   562   852 D AppWidgetServiceImpl: Trying to notify widget update for package com.gabrielrbro.brisa with widget id: 2
+12-28 21:49:29.601   562  1374 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:49:29.604   562  1374 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:49:29.608   562  1374 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-28 21:49:29.667   562  1374 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-28 21:49:29.672   562   852 D AppWidgetServiceImpl: Trying to notify widget update for package com.gabrielrbro.brisa with widget id: 2
+12-28 21:49:29.807   562  1374 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-28 21:49:29.809   562   852 D AppWidgetServiceImpl: Trying to notify widget update for package com.gabrielrbro.brisa with widget id: 2
+12-28 21:49:31.067   562   640 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-28 21:49:36.189  4668  4668 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:49:36.191  4668  4668 I AndroidRuntime: Using default boot image
+12-28 21:49:36.191  4668  4668 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:49:36.251  4668  4668 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 21:49:37.341  4668  4668 D AndroidRuntime: Shutting down VM
+12-28 21:49:38.210  4690  4690 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:49:38.213  4690  4690 I AndroidRuntime: Using default boot image
+12-28 21:49:38.213  4690  4690 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:49:38.268  4690  4690 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 21:49:39.284  4690  4690 D AndroidRuntime: Shutting down VM
+12-28 21:49:42.192   562  1375 I AppWidgetServiceImpl: startListening() 0
+12-28 21:49:43.016   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_REMOVED on user 0
+12-28 21:49:43.016   562   852 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_ADDED on user 0
+12-28 21:49:43.016   562   852 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10209, cmp:ComponentInfo{com.gabrielrbro.brisa/com.gabrielrbro.brisa.widget.BrisaWidget}}}
+12-28 21:49:43.041   562   852 D AppWidgetServiceImpl: Trying to notify provider update
+12-28 21:49:43.041   562   852 D AppWidgetServiceImpl: Trying to notify widget providers changed
+12-28 21:49:43.041  1162  1162 I LauncherAppWidgetHostView: App widget created with id: 2
+12-28 21:49:43.048   562   993 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-28 21:49:43.054   562  1777 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:49:43.079   562   595 I ActivityManager: Start proc 4747:com.gabrielrbro.brisa/u0a209 for broadcast {com.gabrielrbro.brisa/com.gabrielrbro.brisa.widget.BrisaWidget}
+12-28 21:49:43.099  1162  1227 W PackageManager: 	at android.appwidget.AppWidgetProviderInfo.loadDescription(AppWidgetProviderInfo.java:484)
+12-28 21:49:43.101   562   993 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:49:43.125   562   993 I AppWidgetServiceImpl: getWidgetPreview() 0
+12-28 21:49:43.247   562  1663 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-28 21:49:43.247   562  1663 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-28 21:49:43.249   562  1663 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-28 21:49:43.264   562   640 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-28 21:49:43.271   562   579 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-28 21:49:43.273   562   852 D AppWidgetServiceImpl: Trying to notify widget update for package com.gabrielrbro.brisa with widget id: 2
+12-28 21:49:43.273   562   852 D AppWidgetServiceImpl: Trying to notify widget update for package com.gabrielrbro.brisa with widget id: 2
+12-28 21:49:43.274  1162  1162 I LauncherAppWidgetHostView: App widget with id: 2 loaded
+12-28 21:49:48.428   562   579 I AppWidgetServiceImpl: setAppWidgetHidden() 0
