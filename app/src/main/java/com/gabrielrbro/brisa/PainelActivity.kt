@@ -48,7 +48,10 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.unit.dp
+import com.gabrielrbro.brisa.atualizacao.Atualizador
+import com.gabrielrbro.brisa.atualizacao.SituacaoAtualizacao
 import com.gabrielrbro.brisa.ui.BotaoRedondo
+import com.gabrielrbro.brisa.ui.BotaoTexto
 import com.gabrielrbro.brisa.ui.Controles
 import com.gabrielrbro.brisa.ui.Cores
 import com.gabrielrbro.brisa.ui.TemaBrisa
@@ -72,6 +75,11 @@ class PainelActivity : ComponentActivity() {
         }
     }
 
+    override fun onStart() {
+        super.onStart()
+        Atualizador.procurar(pedidoPeloUsuario = false)
+    }
+
     // Saiu do modal (tela inicial, outro app): fecha, para não sobrar uma janela invisível.
     override fun onStop() {
         super.onStop()
@@ -87,6 +95,7 @@ class PainelActivity : ComponentActivity() {
 @Composable
 private fun Painel(visivel: MutableTransitionState<Boolean>, fechar: () -> Unit, abrirApp: () -> Unit) {
     val estado by Central.estado.collectAsState()
+    val situacao by Atualizador.situacao.collectAsState()
     BackHandler(onBack = fechar)
     Box(Modifier.fillMaxSize()) {
         AnimatedVisibility(visivel, enter = fadeIn(), exit = fadeOut()) {
@@ -138,6 +147,9 @@ private fun Painel(visivel: MutableTransitionState<Boolean>, fechar: () -> Unit,
                         BotaoPower(estado)
                     }
                     Controles(estado)
+                    (situacao as? SituacaoAtualizacao.Disponivel)?.let {
+                        BotaoTexto("Versão ${it.versao.nome} disponível. Abrir o app", abrirApp, Modifier.fillMaxWidth())
+                    }
                 }
             }
         }
