@@ -1,0 +1,42 @@
+name: Compilar e publicar
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["**.md", "licencas/**", ".github/workflows/telas.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NUMERO_VERSAO: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v6
+
+      - name: Testar e compilar
+        run: ./gradlew :app:testDebugUnitTest :app:assembleRelease --stacktrace
+
+      - name: Publicar versão
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOTAS: ${{ github.event.head_commit.message }}
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk Brisa.apk
+          # A primeira linha do commit vira o aviso que aparece dentro do app.
+          printf '%s\n' "${NOTAS:-Nova versão}" | head -n 1 > notas.txt
+          gh release create "v1.0.$NUMERO_VERSAO" Brisa.apk \
+            --target "$GITHUB_SHA" --title "Brisa 1.0.$NUMERO_VERSAO" --notes-file notas.txt --latest

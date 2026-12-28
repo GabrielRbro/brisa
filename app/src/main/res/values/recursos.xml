@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Brisa</string>
+    <string name="widget_nome">Controle do ventilador</string>
+    <string name="widget_descricao">Luz, brilho, cor e vento. Ajuste o tamanho para mostrar mais ou menos.</string>
+    <color name="noite">#FF10151D</color>
+    <color name="widget_fundo">#FF141A23</color>
+
+    <style name="Tema.Brisa" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/noite</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- O modal: janela transparente por cima do app que estiver aberto. -->
+    <style name="Tema.Brisa.Painel">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>
